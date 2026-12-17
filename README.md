@@ -1,6 +1,6 @@
 <a href="https://xexcal1burx.github.io"><img src="images/banner.png" alt="XExc4l1burX: Tech Entrepreneur, Owner of Excalibur-Enterprises, CFO of Sentinel-Systems" width="100%"></a>
 
-# Hey there, I'm XExc4l1burX
+# Hello there, I'm XExc4l1burX
 
 **Tech entrepreneur, owner of Excalibur-Enterprises and CFO of Sentinel-Systems.** I handle the corporate strategy and still like to keep my hands in the code.
 Away from the boardroom, I'm usually deep in a single-player RPG with an Earl Grey close by.
@@ -87,7 +87,7 @@ Custom server-side tooling, plugins and automation scripts for Minecraft Java Ed
 - **Drinking:** Earl Grey tea
 - **Listening to:** Rogue VHS - Dust + Stars
 
-More about all of it on [my website](https://xexcal1burx.github.io).
+More about all of it on [My Public GitHub Website](https://xexcal1burx.github.io).
 
 ---
 
